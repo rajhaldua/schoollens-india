@@ -1,0 +1,17 @@
+export { SearchIcon } from "./search";
+export { ShieldCheckIcon } from "./shield-check";
+export { StarIcon } from "./star";
+export { StarSolidIcon } from "./star-solid";
+export { BusIcon } from "./bus";
+export { BookIcon } from "./book";
+export { OpenBookIcon } from "./open-book";
+export { WalletIcon } from "./wallet";
+export { BuildingIcon } from "./building";
+export { CameraIcon } from "./camera";
+export { UserIcon } from "./user";
+export { UserBadgeCheckIcon } from "./user-badge-check";
+export { FilterIcon } from "./filter";
+export { MenuIcon } from "./menu";
+export { MapPinIcon } from "./map-pin";
+export { BrainResearchIcon } from "./brain-research";
+export { ThreeStarsIcon } from "./three-stars";

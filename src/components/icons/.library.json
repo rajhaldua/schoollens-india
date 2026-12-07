@@ -1,0 +1,25 @@
+{
+  "library": "iconoir",
+  "prefix": "iconoir",
+  "source": "iconify",
+  "installedAt": "2026-12-07T18:13:11.216Z",
+  "icons": [
+    "book",
+    "brain-research",
+    "building",
+    "bus",
+    "camera",
+    "filter",
+    "map-pin",
+    "menu",
+    "open-book",
+    "search",
+    "shield-check",
+    "star",
+    "star-solid",
+    "three-stars",
+    "user",
+    "user-badge-check",
+    "wallet"
+  ]
+}
